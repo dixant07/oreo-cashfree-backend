@@ -1,0 +1,6 @@
+src/controllers/payment.controller.ts(26,45): error TS2339: Property 'PGCreateOrder' does not exist on type 'typeof Cashfree'.
+src/services/cashfree.service.ts(4,10): error TS2339: Property 'XClientId' does not exist on type 'typeof Cashfree'.
+src/services/cashfree.service.ts(5,10): error TS2339: Property 'XClientSecret' does not exist on type 'typeof Cashfree'.
+src/services/cashfree.service.ts(6,10): error TS2339: Property 'XEnvironment' does not exist on type 'typeof Cashfree'.
+src/services/cashfree.service.ts(6,73): error TS2339: Property 'Environment' does not exist on type 'typeof Cashfree'.
+src/services/cashfree.service.ts(6,107): error TS2339: Property 'Environment' does not exist on type 'typeof Cashfree'.

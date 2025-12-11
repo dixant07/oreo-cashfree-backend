@@ -1,0 +1,60 @@
+{
+  "server": {
+    "port": "8080",
+    "env": "PRODUCTION",
+    "host": "0.0.0.0"
+  },
+  "auth": {
+    "apiKey": "default-api-key",
+    "twoFactorSecret": "",
+    "jwtSecret": ""
+  },
+  "cashfree": {
+    "pg": {
+      "appId": "put your app id here",
+      "appSecret": "put your app secret here",
+      "env": "PRODUCTION",
+      "apiVersion": "2023-08-01",
+      "_production_credentials_comment": "Production credentials (DO NOT USE FOR TESTING)",
+      "_prod_appId": "put your app id here",
+      "_prod_appSecret": "put your app secret here"
+    },
+    "payouts": {
+      "clientId": "YOUR_PAYOUTS_CLIENT_ID",
+      "clientSecret": "YOUR_PAYOUTS_CLIENT_SECRET",
+      "env": "PRODUCTION",
+      "_test_credentials_comment": "Use these for sandbox/test environment",
+      "_test_clientId": "",
+      "_test_clientSecret": ""
+    },
+    "verification": {
+      "clientId": "",
+      "clientSecret": "",
+      "env": "PRODUCTION",
+      "_test_credentials_comment": "Use these for sandbox/test environment",
+      "_test_clientId": "",
+      "_test_clientSecret": ""
+    },
+    "secureId": {
+      "appId": "put your app id here",
+      "appSecret": "put your app secret here",
+      "_test_credentials_comment": "Use these for sandbox/test environment",
+      "_test_appId": "",
+      "_test_appSecret": ""
+    },
+    "twoFactor": {
+      "publicKeyPath": "/path/to/public_key.pem"
+    }
+  },
+  "webhooks": {
+    "secret": "put your webhook secret here"
+  },
+  "firebase": {
+    "serviceAccount": "put your firebase service account here",
+    "projectId": "put your firebase project id here"
+  },
+  "logging": {
+    "level": "info",
+    "file": "app.log"
+  }
+}
